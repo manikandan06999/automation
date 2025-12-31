@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "947905625776",
+    "project_id": "bahuriya-3777a",
+    "storage_bucket": "bahuriya-3777a.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947905625776:android:600066d7427ed845240575",
+        "android_client_info": {
+          "package_name": "com.mab.bahuriyaDel"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXLSYmMUfkj7bqcPH2scD2twWyCMYCKpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:947905625776:android:97cf1aefe781ba1e240575",
+        "android_client_info": {
+          "package_name": "com.mab.bahuriyaUser"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBXLSYmMUfkj7bqcPH2scD2twWyCMYCKpY"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

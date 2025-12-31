@@ -5,3 +5,4 @@ export function token(input = "") {
     .replace(/[^a-z0-9]/g, "")
     .substring(0, 20);
 }
+

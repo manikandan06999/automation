@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "355192849199",
+    "project_id": "nextone-f9c3d",
+    "storage_bucket": "nextone-f9c3d.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355192849199:android:6cf2a5008a4c4b38bb97da",
+        "android_client_info": {
+          "package_name": "com.mab.nextonenew1"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKJTknpaENqVBr1PuChLJOoBxqzpG1dpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:355192849199:android:548ee8a17bc77276bb97da",
+        "android_client_info": {
+          "package_name": "com.mab.nextooneusero"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCKJTknpaENqVBr1PuChLJOoBxqzpG1dpI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
