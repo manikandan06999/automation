@@ -1,3 +1,36 @@
-flutter-app/
+# Node
 node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Env
 .env
+.env.*
+
+# Logs
+logs/
+*.log
+
+# Flutter / Android generated
+flutter-projects/**/build/
+flutter-projects/**/.gradle/
+flutter-projects/**/.dart_tool/
+flutter-projects/**/.flutter-plugins
+flutter-projects/**/.flutter-plugins-dependencies
+
+# Android
+**/android/app/build/
+**/android/build/
+
+# iOS
+**/ios/Pods/
+**/ios/build/
+
+# IDE
+.vscode/
+.idea/
+*.iml
+
+# OS
+.DS_Store
+Thumbs.db
